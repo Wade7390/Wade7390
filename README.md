@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hello, I'm Wade7390
 
-<!--
-**Wade7390/Wade7390** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer who is into fantasy books
 
-Here are some ideas to get you started:
+Hey all, I'm a systems programmer. Shipping small and often. Writes Python & SQL. 📚 🎧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**These days:** Learning PHP and Elixir; Building a tool that scratches my own itch.
+
+**Languages:** Native Greek, conversational Spanish
+
+**Off the clock:** I debug better after coffee.
+
+**Toolbox:** Python & PyTorch, HTML & CSS, Java, Python, Go & Rust, Perl, Haskell, Julia
+
+**About me:** Backend developer · OCaml.
+
+**Things I'm into:** APIs, web performance and Python
